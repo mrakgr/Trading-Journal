@@ -15089,3 +15089,13 @@ We are trained not to see it.
 ```
 
 I am currently reeling from realizing how risky trading short outside of RTH really is. It killed DawnFader and my short news trades. My revenge will be to train a NN to trade intraday momentum, the one style of trading I've failed to do consistently.
+
+...
+
+By that here is what I really mean.
+
+![](images/PLYX_2026-02-17.png)
+![](images/ENSC_2026-05-11.png)
+![](images/BIYA_2026-10-07.png)
+
+DawnFader is currently my best system, but the non-RTH periods have insane spikes like these on their roulette wheel. I cannot deal with 10-25x spikes no matter how good the rest of the system is. IBKR is requiring very heavy margin and restricting trading on DawnFader candidates too.

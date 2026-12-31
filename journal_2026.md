@@ -15088,4 +15088,4 @@ Mechanism: trading your real life for a cheap hit of dopamine.
 We are trained not to see it.
 ```
 
-I am currently reling from realizing how risky trading short outside of RTH really is. It killed DawnFader and my short news trades. My revenge will be to train a NN to trade intraday momentum, the one style of trading I've failed to do consistently.
+I am currently reeling from realizing how risky trading short outside of RTH really is. It killed DawnFader and my short news trades. My revenge will be to train a NN to trade intraday momentum, the one style of trading I've failed to do consistently.

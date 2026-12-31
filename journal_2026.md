@@ -15066,3 +15066,26 @@ I said the following to Malcolm:
 Short dated options, 0DTEs, gap shorts, and news trading. I am going to aim to cover all of this in the next few months and see where it gets me. Since there are edges in liquid short dated options, it's plausible that I might find them in 0DTEs as well. 
 
 Tomorrow, I think I am going to download the intraday quote data for SPY, that should be enough to tell me whether there is an edge in trading 0DTEs using any of the existing patterns that I've found. If I can find edges in SPY, I'll be able to find edges in many more places. 
+
+12/31/2026
+
+6:30pm. It's been a while since I posted here.
+
+https://www.youtube.com/watch?v=cwwOMuXwClE
+Why Smart Money Is Leaving the Dating Market
+
+```
+The hardest person to break free from is the person you've been conditioned to be.
+1. Modern Romance: flattery, intimacy & cheap promises → free provision.
+2. Governments: glory, honor & duty → dangerous sacrifice.
+3. Corporations: “we’re a family” & passion → unpaid overtime.
+4. Academia: prestige & “experience” → free research.
+5. Charities: pity & moral obligation → unpaid labor.
+6. Scammers: fake urgency & helplessness → free money.
+
+Mechanism: trading your real life for a cheap hit of dopamine.
+
+We are trained not to see it.
+```
+
+I am currently reling from realizing how risky trading short outside of RTH really is. It killed DawnFader and my short news trades. My revenge will be to train a NN to trade intraday momentum, the one style of trading I've failed to do consistently.
